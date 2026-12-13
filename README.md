@@ -1,5 +1,6 @@
 # USA Real Estate Price Prediction
 
+University project completed for the Data Science course at Yerevan State University.
 An end-to-end machine learning notebook for exploring and modeling home sale prices across the United States.
 
 The project starts with a large Kaggle real-estate dataset, takes a reproducible sample because the full CSV is memory-intensive, cleans and prepares the listing data, and compares several regression models on a held-out test set. It also includes exploratory charts and a tuned LightGBM experiment.
